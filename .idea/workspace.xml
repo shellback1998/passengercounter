@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="54fe7488-9269-492d-b5a2-f790cc624c83" name="Changes" comment="&#10;Create the HTML, CSS and index.js folder and created the first function">
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,7 +65,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1785597113817</updated>
-      <workItem from="1785597114665" duration="6434000" />
+      <workItem from="1785597114665" duration="7537000" />
     </task>
     <task id="LOCAL-00001" summary="&#10;Create the HTML, CSS and index.js folder and created the first function">
       <option name="closed" value="true" />
@@ -76,7 +75,23 @@
       <option name="project" value="LOCAL" />
       <updated>1785618442284</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="&#10;Create the HTML, CSS and index.js folder and created the first function">
+      <option name="closed" value="true" />
+      <created>1785670968830</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1785670968830</updated>
+    </task>
+    <task id="LOCAL-00003" summary="&#10;Create the HTML, CSS and index.js folder and created the first function">
+      <option name="closed" value="true" />
+      <created>1785671185827</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1785671185827</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
