@@ -36,3 +36,9 @@ button {
     background: darkgreen;
 }
 
+.container {
+    max-width: 80%;
+    margin: auto;
+    border: 3px solid black;
+    border-radius: 10px;
+}
